@@ -4,7 +4,7 @@ A simple FAQ-style webpage built using HTML, CSS, and JavaScript with Object-Ori
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 project/
@@ -17,7 +17,7 @@ project/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Download all 4 files into the same folder
 2. Open `index.html` in any web browser
@@ -35,7 +35,7 @@ project/
 
 ---
 
-## 📋 Assignment Requirements Covered
+## Assignment Requirements Covered
 
 | Requirement | How It's Done |
 |---|---|
@@ -58,7 +58,7 @@ project/
 
 ---
 
-## 🧠 OOP Concepts Used
+## OOP Concepts Used
 
 **Class:** `QAItem`
 
@@ -74,7 +74,7 @@ project/
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
